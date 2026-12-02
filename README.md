@@ -46,6 +46,9 @@ A lightweight, zero-dependency **Two-Way Cinema 4D ↔ Blender Bridge** over loc
 ## Companion AI Tool
 Want AI assistance for building MoGraph setups and Python scripts inside Cinema 4D? Pair this bridge with **[CinePal](https://github.com/krisppy/CinePal)**!
 
+> [!NOTE]
+> **Upgrading from an older CinePal (`v0.1.0`–`v0.2.0`)?** Please **uninstall the legacy `CinePal Bridge` extension in Blender** (to avoid a port `19895` conflict) and **update CinePal to `v0.3.0+`** in Cinema 4D so both tools run cleanly side-by-side.
+
 ## Support, Feedback & Discussions
 - **Bug Reports & Feature Requests:** Open an issue in **[Issues](https://github.com/krisppy/c4d-to-blender/issues/new/choose)**.
 - **Questions, Workflows & Ideas:** Join **[Discussions](https://github.com/krisppy/c4d-to-blender/discussions)**.
