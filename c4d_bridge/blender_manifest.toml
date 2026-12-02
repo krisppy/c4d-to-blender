@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+
+id = "c4d_bridge"
+version = "1.0.0"
+name = "C4D to Blender"
+tagline = "Two-way Cinema 4D <-> Blender bridge over localhost TCP with Cinema Slate UI, in-place Alembic reload, and material preservation"
+maintainer = "Kris Pruekvimolphan"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+website = "https://github.com/krisppy/c4d-to-blender"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+network = "Uses localhost TCP (127.0.0.1:19895/19896) for Cinema 4D bridge and optional GitHub Releases update checks"
