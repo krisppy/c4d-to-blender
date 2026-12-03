@@ -1,4 +1,4 @@
-# C4D to Blender (`v1.0.0`)
+# C4D to Blender (`v1.0.1`)
 
 ![C4D to Blender Banner](assets/c4d-to-blender-banner.jpg)
 
@@ -28,9 +28,9 @@ A lightweight, zero-dependency **Two-Way Cinema 4D ↔ Blender Bridge** over loc
 
 ## Installation
 
-### 1. Blender Extension (`c4d-to-blender_BLENDER-addon-v1.0.0.zip`)
-1. Download `c4d-to-blender_BLENDER-addon-v1.0.0.zip`.
-2. In **Blender** (4.2 LTS – 5.3+), go to **Edit → Preferences → Add-ons → Install from Disk...** and select `c4d-to-blender_BLENDER-addon-v1.0.0.zip`.
+### 1. Blender Extension (`c4d-to-blender_BLENDER-addon-v1.0.1.zip`)
+1. Download `c4d-to-blender_BLENDER-addon-v1.0.1.zip`.
+2. In **Blender** (4.2 LTS – 5.3+), go to **Edit → Preferences → Add-ons → Install from Disk...** and select `c4d-to-blender_BLENDER-addon-v1.0.1.zip`.
 3. Enable **C4D to Blender**.
 
 > [!IMPORTANT]
