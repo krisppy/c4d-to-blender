@@ -1,7 +1,7 @@
 schema_version = "1.0.0"
 
 id = "c4d_bridge"
-version = "1.0.0"
+version = "1.0.1"
 name = "C4D to Blender"
 tagline = "Two-way Cinema 4D <-> Blender bridge over localhost TCP with Cinema Slate UI, in-place Alembic reload, and material preservation"
 maintainer = "Kris Pruekvimolphan"

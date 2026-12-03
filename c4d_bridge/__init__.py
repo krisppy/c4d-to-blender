@@ -3,7 +3,7 @@
 bl_info = {
     "name": "C4D to Blender",
     "author": "Kris Pruekvimolphan",
-    "version": (1, 0, 0),
+    "version": (1, 0, 1),
     "blender": (4, 2, 0),
     "location": "View3D > Sidebar > C4D",
     "description": "Two-way Cinema 4D <-> Blender bridge over localhost TCP with Cinema Slate UI, in-place Alembic reload, and material preservation",
