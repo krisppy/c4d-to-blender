@@ -4,6 +4,8 @@
 
 A lightweight, zero-dependency **Two-Way Cinema 4D ↔ Blender Bridge** over localhost TCP (`127.0.0.1:19895` / `19896`), featuring the **Cinema Slate** floating viewport card UI in Blender, in-place Alembic reload, and automatic Blender material preservation.
 
+> **Support Development ($3+ on Gumroad):** C4D to Blender is open-source (GPL-3.0). If it saves you time in your pipeline, please consider picking it up for **$3+ on [Gumroad](https://pkrisppy.gumroad.com/l/tmsntd)** — every purchase directly helps support ongoing maintenance and new free 3D tools.
+
 > **Blender is Home Base:** Model, UV, shade, light, and render in Blender (Cycles / EEVEE) — push hero meshes to Cinema 4D for MoGraph, Cloners, Fields, Voronoi Fracture, or Volume Builder, and pull animated results straight back into your Blender scene.
 
 ---
