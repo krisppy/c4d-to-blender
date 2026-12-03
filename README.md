@@ -10,6 +10,11 @@ A lightweight, zero-dependency **Two-Way Cinema 4D ↔ Blender Bridge** over loc
 
 ---
 
+<p align="center">
+  <img src="assets/c4d-to-blender-n-panel.png" alt="C4D to Blender Cinema Slate N-Panel" width="340" />
+  <img src="assets/c4d-to-blender-c4d-panel.png" alt="C4D to Blender Panel in Cinema 4D" width="340" />
+</p>
+
 ## Features
 
 - **Two-Way Localhost TCP Round-Trip:**
